@@ -1,33 +1,33 @@
 [
   {
-    "category": "longterm",
-    "checksum": "dd29544e7ada59b765983fca4d445248e8414e7af668466b1cd4ee48cbafd4ad",
-    "date": "2026-11-23",
-    "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.275.tar.xz",
+    "category": "eol",
+    "checksum": "88e0af5eeeec234f53cb45f61fa61e2592f8224be8cdf919ec8cc6b53068e10a",
+    "date": "2026-12-01",
+    "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.276.tar.xz",
     "package": {
       "name": "5_10"
     },
     "meta": {
-      "link": "https://git.kernel.org/stable/h/v5.10.275",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.275.tar.sign",
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.275"
+      "link": "https://git.kernel.org/stable/h/v5.10.276",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.10.276.tar.sign",
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.10.276"
     },
-    "version": "5.10.275"
+    "version": "5.10.276"
   },
   {
-    "category": "longterm",
-    "checksum": "18b909e36ec2949b5928a1dc4da101699a5db007529311de4a740b8e09299e1b",
-    "date": "2026-11-23",
-    "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.226.tar.xz",
+    "category": "eol",
+    "checksum": "e866c524090e8d268eb49431f747ed561ef7fa27030073f40c4bf2e6bc9bd5fe",
+    "date": "2026-12-01",
+    "url": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.xz",
     "package": {
       "name": "5_15"
     },
     "meta": {
-      "link": "https://git.kernel.org/stable/h/v5.15.226",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.226.tar.sign",
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.226"
+      "link": "https://git.kernel.org/stable/h/v5.15.227",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v5.x/linux-5.15.227.tar.sign",
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.15.227"
     },
-    "version": "5.15.226"
+    "version": "5.15.227"
   },
   {
     "category": "longterm",
