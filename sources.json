@@ -90,21 +90,6 @@
     "version": "6.6.163"
   },
   {
-    "category": "eol",
-    "checksum": "d0f6b1d7324c937ccaeb5c4ca7084bfcf71db2edb3e2d3a31f0ad83a681809ab",
-    "date": "2026-11-01",
-    "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.15.tar.xz",
-    "package": {
-      "name": "7_2"
-    },
-    "meta": {
-      "link": "https://git.kernel.org/stable/h/v7.2.15",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.2.15.tar.sign",
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.2.15"
-    },
-    "version": "7.2.15"
-  },
-  {
     "category": "stable",
     "checksum": "c4cbb90c12f90d59e49320b9ab0b5e7b7de0c15dd56ede5bc0c81ba16b30e59d",
     "date": "2026-11-30",
