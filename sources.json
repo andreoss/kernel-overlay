@@ -106,7 +106,7 @@
   },
   {
     "category": "mainline",
-    "checksum": "f0571c1b8c3d456aba382c78b3e797ff586532074f06a4650bf4a5347c490899",
+    "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "date": "2026-11-29",
     "url": "https://git.kernel.org/torvalds/t/linux-7.4-rc5.tar.gz",
     "package": {
