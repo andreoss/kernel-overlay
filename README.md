@@ -17,7 +17,7 @@ nix flake show github:andreoss/kernel-overlay
 <!--START-->
 |Version|Package|Date|
 |---|---|---|
-|7.4.0-rc5|mainline|2026-11-29|
+|7.4.0-rc6|mainline|2026-12-06|
 |7.3.8|stable|2026-12-06|
 |6.18.67|6_18|2026-12-06|
 |6.12.121|6_12|2026-12-06|

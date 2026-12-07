@@ -106,17 +106,17 @@
   },
   {
     "category": "mainline",
-    "checksum": "f0571c1b8c3d456aba382c78b3e797ff586532074f06a4650bf4a5347c490899",
-    "date": "2026-11-29",
-    "url": "https://git.kernel.org/torvalds/t/linux-7.4-rc5.tar.gz",
+    "checksum": "82992140f2ad30987797e29b35a68e84dcbd6a51d4e66815ebb26952429eb825",
+    "date": "2026-12-06",
+    "url": "https://git.kernel.org/torvalds/t/linux-7.4-rc6.tar.gz",
     "package": {
       "name": "mainline"
     },
     "meta": {
-      "link": "https://git.kernel.org/torvalds/h/v7.4-rc5",
+      "link": "https://git.kernel.org/torvalds/h/v7.4-rc6",
       "pgp": "",
       "changelog": ""
     },
-    "version": "7.4.0-rc5"
+    "version": "7.4.0-rc6"
   }
 ]
