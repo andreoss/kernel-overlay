@@ -61,18 +61,18 @@
   },
   {
     "category": "longterm",
-    "checksum": "92226180b2aebb92a50e71842f84d94d032ac5bbca38adbb9fd975ddeba4c31c",
-    "date": "2026-12-20",
-    "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.xz",
+    "checksum": "d11c81147c62c5e79497a5b21c53e157cc76ffca768b677f52d8433664896536",
+    "date": "2026-12-23",
+    "url": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.xz",
     "package": {
       "name": "6_18"
     },
     "meta": {
-      "link": "https://git.kernel.org/stable/h/v6.18.70",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.70.tar.sign",
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.70"
+      "link": "https://git.kernel.org/stable/h/v6.18.71",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.71.tar.sign",
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v6.x/ChangeLog-6.18.71"
     },
-    "version": "6.18.70"
+    "version": "6.18.71"
   },
   {
     "category": "longterm",
@@ -91,18 +91,18 @@
   },
   {
     "category": "stable",
-    "checksum": "42d0e97a7573f377b98f372b69a71c4e7551c9694937917134f076d4961030a1",
-    "date": "2026-12-19",
-    "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.xz",
+    "checksum": "8113b22d40f3b971283e134e5c666b3ad7f3874d9c1e9bbc0356ca3ff6cfc65e",
+    "date": "2026-12-23",
+    "url": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.xz",
     "package": {
       "name": "stable"
     },
     "meta": {
-      "link": "https://git.kernel.org/stable/h/v7.3.10",
-      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.10.tar.sign",
-      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.10"
+      "link": "https://git.kernel.org/stable/h/v7.3.11",
+      "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.11.tar.sign",
+      "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.11"
     },
-    "version": "7.3.10"
+    "version": "7.3.11"
   },
   {
     "category": "mainline",
